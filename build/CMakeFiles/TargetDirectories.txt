@@ -1,0 +1,3 @@
+/home/takwa/EmbeddedLinuxProject/build/CMakeFiles/main.dir
+/home/takwa/EmbeddedLinuxProject/build/CMakeFiles/edit_cache.dir
+/home/takwa/EmbeddedLinuxProject/build/CMakeFiles/rebuild_cache.dir
